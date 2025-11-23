@@ -7,7 +7,7 @@ Aquí hay algunas funciones que pueden ser útiles en muchos aspectos.
 >
 > Para los ejemplos usaremos la importación directa `jtEssentials`
 > ```typescript
-> import jtEssentials from '@javiertinc/essentials';
+> import jtEssentials from '@javiert.dev/essentials';
 > ```
 
 ## Mask
