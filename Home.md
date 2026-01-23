@@ -5,7 +5,7 @@ Una librería con variedad de funciones útiles que considero esenciales en la m
 > [!NOTE]
 > Este proyecto está hecho con Typescript e incluye el tipado de las funciones. Si no estás familiarizado con Typescript, puedes consultar la [documentación oficial](https://www.typescriptlang.org/docs/).
 
-[![Instalación](https://s6.imgcdn.dev/YKWqNg.png)](https://github.com/javiertdev/essentials/wiki)
+[![Instalación](https://s6.imgcdn.dev/YKWqNg.png)](https://github.com/javiertdev/jtEssentials/wiki)
 ¡Empezar con jtEssentials es rápido y sencillo! Solo necesitas un gestor de paquetes como npm, yarn o pnpm. Si ya tienes uno instalado, simplemente ejecuta uno de los siguientes comandos en la raíz de tu proyecto:
 
 ```bash
@@ -61,12 +61,12 @@ let password = jtEssentials.gen.password(12);
 
 Aquí tienes una lista de las funciones que puedes encontrar en jtEssentials. Cada función tiene su propia sección con ejemplos de uso y detalles sobre su funcionamiento.
 
-- [jtEssentials.data](https://github.com/javiertdev/essentials/wiki/Data)
-- [jtEssentials.text](https://github.com/javiertdev/essentials/wiki/Text)
-- [jtEssentials.util](https://github.com/javiertdev/essentials/wiki/Util)
-- [jtEssentials.gen](https://github.com/javiertdev/essentials/wiki/Gen)
-- [jtEssentials.log](https://github.com/javiertdev/essentials/wiki/Log)
-- [jtEssentials.date](https://github.com/javiertdev/essentials/wiki/Date)
+- [jtEssentials.data](https://github.com/javiertdev/jtEssentials/wiki/Data)
+- [jtEssentials.text](https://github.com/javiertdev/jtEssentials/wiki/Text)
+- [jtEssentials.util](https://github.com/javiertdev/jtEssentials/wiki/Util)
+- [jtEssentials.gen](https://github.com/javiertdev/jtEssentials/wiki/Gen)
+- [jtEssentials.log](https://github.com/javiertdev/jtEssentials/wiki/Log)
+- [jtEssentials.date](https://github.com/javiertdev/jtEssentials/wiki/Date)
 
 ## Estructura del proyecto
 
